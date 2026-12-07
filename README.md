@@ -29,7 +29,7 @@ run, not an estimate.
 
 ## Selected earlier work
 
-### Silent De-escalation in the ICU · [`silent-icu-shifts`](https://github.com/BrettKnox/silent-icu-shifts)
+### Silent De-escalation in the ICU · team project, Mayo Clinic Datathon 2026
 
 > **MIMIC-IV Datathon 2026**: multi-institutional research collaboration
 
